@@ -1,19 +1,19 @@
 variable "ubuntu_ami_name" {
-    description = "This is the ami name i use for my EC2 instance"
+  description = "This is the ami name i use for my EC2 instance"
 
-    default = "ubuntu/images/hvm-ssd-gp3/ubuntu-noble-24.04-amd64-server-*"
-  
+  default = "ubuntu/images/hvm-ssd-gp3/ubuntu-noble-24.04-amd64-server-*"
+
 }
 
 variable "ubuntu_ami_owner" {
-    default = "099720109477"
-  
+  default = "099720109477"
+
 }
 
 variable "aws_region" {
 
-    default = "eu-west-3"
-  
+  default = "eu-west-3"
+
 }
 
 variable "vpc_id" {
@@ -22,11 +22,11 @@ variable "vpc_id" {
 }
 
 variable "vpc_id_address" {
-    default = "172.31.0.0/16"
-  
+  default = "172.31.0.0/16"
+
 }
 
-variable "my_key" {
-    default = file("~/.ssh/id_ed25519.pub")
-  
+variable "my_instence_type" {
+  default = "t2.micro"
+
 }
